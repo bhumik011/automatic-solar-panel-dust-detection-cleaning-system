@@ -1,0 +1,2 @@
+Suggested first commit message:
+Add initial solar panel dust detection and mist cleaning project
